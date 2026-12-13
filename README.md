@@ -29,3 +29,11 @@ See the [captcha](../captcha/) token model and [csrf](../csrf/) constant-time pa
 ## License
 
 Apache-2.0.
+
+## Implementation status
+
+🚧 **Scaffold.** Directory convention and threat model are in place. The Node
+reference (`node/`) exposes a private package `@argus-lib/auth` awaiting the first
+implementation; language ports (`python/ go/ rust/ php/ ruby/ cpp/ java/ zig/`)
+will mirror it once `spec/vectors` is defined. Contributions welcome — see
+[CONTRIBUTING.md](../CONTRIBUTING.md).

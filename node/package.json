@@ -1,0 +1,10 @@
+{
+  "name": "@argus-lib/auth",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Authentication & sessions — Argon2 hashing, session management, MFA/TOTP, token issuance",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/Argus-Lib/auth.git" },
+  "scripts": { "build": "echo 'scaffold — implementation pending'", "test": "echo 'scaffold — implementation pending'" }
+}
