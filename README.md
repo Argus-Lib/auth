@@ -1,0 +1,31 @@
+# auth — authentication & sessions
+
+> Part of the [Argus](../README.md) security family.
+
+Password hashing (Argon2id), session management, MFA/TOTP, and token issuance. Defends against credential theft, session fixation/hijacking, and token forgery.
+
+Status: **scaffold** — directory convention + threat model in place; Nodes
+reference and language ports to be filled in following [CONTRIBUTING.md](../CONTRIBUTING.md).
+
+## Layout (per-language, shared spec)
+
+```
+auth/
+├── spec/vectors/   # language-neutral tests
+├── node/           # reference impl to build here
+├── python/ go/ rust/ php/ ruby/ java/ cpp/ zig/   # ports to match spec/vectors
+```
+
+## Reference material
+
+See the [captcha](../captcha/) token model and [csrf](../csrf/) constant-time patterns for reusable crypto conventions.
+
+## Threat model (to complete)
+
+| Threat | Planned defense |
+|---|---|
+| … | … |
+
+## License
+
+Apache-2.0.
